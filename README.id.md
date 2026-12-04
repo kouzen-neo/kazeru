@@ -96,7 +96,7 @@ Kazeru gratis dipakai. Paket dan beli kode Pro dengan QRIS di website: [kazeru.k
 
 ## Masukan
 
-Bug dan ide: [Issues](https://github.com/kouzen-neo/kazeru/issues), atau [Discord](https://discord.gg/CdZUeMQQK).
+Bug dan ide: [Issues](https://github.com/kouzen-neo/kazeru/issues), [Discord](https://discord.gg/ghD2aAU6nM) atau [Facebook](https://www.facebook.com/yannkiniku).
 
 Perubahan tiap versi: [CHANGELOG.md](CHANGELOG.md).
 

@@ -96,7 +96,7 @@ Kazeru is free to use. Plans and buying a Pro code with QRIS on the website: [ka
 
 ## Feedback
 
-Bugs and ideas: [Issues](https://github.com/kouzen-neo/kazeru/issues), or [Discord](https://discord.gg/W25F7Y6CsD).
+Bugs and ideas: [Issues](https://github.com/kouzen-neo/kazeru/issues), [Discord](https://discord.gg/ghD2aAU6nM) or [Facebook](https://www.facebook.com/yannkiniku).
 
 Changes per version: [CHANGELOG.md](CHANGELOG.md).
 
