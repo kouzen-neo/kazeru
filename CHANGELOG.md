@@ -2,6 +2,123 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.3.0 (2026-12-04)
+
+### Kazeru's own detector
+- Kazeru now finds bubbles and text with its own text-segmentation model. Kazeru Fast (7.6 MB)
+  comes with the app and is the default; Kazeru Accurate (18 MB) is an optional download for dense
+  or overlapping text. Both find speech bubbles and text outside bubbles in one pass.
+- Touching and overlapping bubbles are split into separate boxes, and leftover pieces of text
+  inside bubbles are no longer reported as free text.
+- Kazeru Fast and Accurate build each box from a paragraph of text, so two bubbles that touch are
+  no longer translated as one, a sentence is no longer translated twice when a box reached into
+  the next bubble, and a balloon with several sentences gets one box per sentence. Bubbles the
+  model only half saw (faint, tinted or with holes) are found from the page itself.
+- With Kazeru Fast and Accurate, text outside bubbles is always translated; the "Translate text
+  outside bubbles" setting now applies to Kazeru Old only and is shown only when it is chosen.
+- The old detector stays available as Kazeru Old (YOLO, 50 MB download). It is no longer inside
+  the installer, so the download is smaller.
+- Model downloads can be paused and resumed, continue after an interruption, and show their speed
+  and time left.
+
+### Translate panel
+- **Kazeru Local**: translate on this computer with KazeGemPT, without an API key or an
+  internet connection once downloaded. Pick Q4_K_M (fastest), Q5_K_M, Q6_K or Q8_0 (most accurate)
+  in Settings > AI provider; Kazeru downloads the model and the llama.cpp runtime, runs it on the
+  graphics card when it can (Vulkan on Windows and Linux, Metal on macOS) and stops it when it is
+  idle. Bubbles are read with Local OCR.
+- Paste a screenshot or an image copied in a browser with Ctrl+V (Cmd+V on macOS) to translate it
+  as a page; pasted pages make a project named "Pasted".
+- The Detection card has the Model, Detection (Auto, Vision, OCR only) and Inpainting (Auto, Telea,
+  LaMa, Off) choices in one place, with sizes and a download prompt for the ones you do not have
+  yet. Settings > Output no longer repeats them. A closed menu shows the name only; the sizes are
+  in the open list.
+- The status chip at the bottom right is now "Loaded models", with the names and sizes of the
+  models loaded now and their total; models that load on first use are not listed.
+- Translating without LaMa offers it each time (cleaner on artwork, screentones and colour, but
+  slower), with **Continue with Telea** (fast, fine on plain bubbles). The Erase brush and models
+  that cannot read images offer LaMa or Local OCR when it would help, with an option to continue
+  without it.
+
+### Lettering and cleaning
+- LaMa starts loading in the background when a translation starts, instead of when the first
+  page reaches cleaning, and stays loaded for the next translation; Loaded models lists it once
+  it is loaded.
+- Text is centred in the bubble's real shape (tails are ignored), lines are balanced so a last
+  line is not a single word, and text sizes stay consistent across a page. Text over busy art gets
+  a stronger outline.
+- Erasing text outside bubbles covers the whole lettering, and LaMa sees more of the
+  surroundings and works at the page's own resolution, so screentones and thin lines stay sharp.
+
+### Smaller exports
+- Export CBZ and Export PDF first ask for the page quality (Original, High, Balanced, Small), a
+  page width limit (for example 1600 px for phones) and whether black-and-white pages are stored in
+  grayscale. Kazeru remembers the choice; Original exports as before. Only the exported file
+  changes, never the project.
+- A 43-page chapter of 1284 px PNG pages went from 96 MB as CBZ to 19 MB at Balanced and 12 MB at
+  Small, 1200 px and grayscale, in about a second.
+- PDF has its own list: Lossless (every pixel kept; the same chapter is 63 MB instead of 23 MB
+  at the standard JPEG 90), Standard, Balanced and Small.
+- A page is kept as it was when re-encoding would not make it smaller. The message after an export
+  shows the new size next to the old one.
+- **Enlarge small pages with AI**: the optional AI Upscaler (Real-ESRGAN anime, 3 MB) enlarges
+  low-resolution pages up to the chosen width when exporting. Lines and lettering come out sharper;
+  screentone dots turn into flat gray. It takes a few seconds per page (about 6 s for a 640 px page
+  here), and the status bar shows the progress with a Cancel button.
+
+### Editor
+- Detect is one click with Kazeru Fast or Accurate and finds bubbles and free text together; the
+  separate bubble and free-text choices remain for Kazeru Old. The Editor uses the model chosen in
+  the Translate panel.
+- Retranslating with a model that cannot read images asks to download Local OCR first.
+- The **Review** tab next to Layers and Navigator lists the boxes across the chapter that need a
+  look: text that does not fit, lettering that was not erased, empty boxes and boxes outside the
+  page, and the boxes marked SKIP (turn Skipped off to hide those). Click one, or press F8 and
+  Shift+F8, to go to it.
+- **Batch edit** can be limited to bubbles, text outside bubbles, the selected boxes, boxes that
+  contain the Find text, or bubbles of one drawn shape. Whole word keeps "Kak" from changing
+  "Kakek". "Same as the selected box" copies one box's look to the others, each keeping its own
+  bubble and rotation. The dialog counts the changes on this page and the other pages before
+  running, and **Undo batch** puts the whole chapter back at once. Its Size sets a scale, one size
+  in pixels for every box, or Auto.
+- The text size can be read and typed in pixels as well as as a scale: Auto shows the size it
+  draws at ("Auto · 22 px"), and the inspector's size field switches between × and px.
+
+### Fixes
+- An em dash or en dash in a translation no longer shows up as an empty box: the bundled fonts
+  have no such glyph, so Kazeru draws a matching bar or hyphen instead.
+- Cancel stops a translation at once, also in the middle of a request: the request is dropped
+  (a model server on this computer stops working on it too) and the pages being translated are
+  not written. Pages already finished are kept.
+- Models on this computer (llama.cpp, Ollama, LM Studio at a `localhost` address with the
+  Custom provider) get one request at a time, a cap on the answer length, and no time limit on
+  the answer; when the server is not running, the run says so at once instead of retrying.
+  Bubbles read with local OCR go in fewer requests.
+- File, folder and save dialogs no longer freeze the window (for example under Wayland).
+- Projects, the Editor's page strip and Translate no longer stutter while covers and page
+  thumbnails load: large pages are decoded in the background.
+- A model's answer can only fill boxes of the request it belongs to; an answer under the wrong
+  number no longer lands in another bubble.
+- Very large bubbles are sent in small groups and are upscaled less.
+
+### Upgrading
+- Settings, licence and projects are kept. If you used the old detector and it is not on this
+  computer, Kazeru switches to Kazeru Fast; download Kazeru Old in Settings > Models to keep using it.
+- Translating sound effects is turned off once with this update (it was on by default). Turn it
+  back on in the Translate panel if you want it.
+
+### Command line and agents
+- `kzrs translate` takes `--detector` (`textseg-small`, `textseg-large`, `classic`) and
+  `--read-mode` (`auto`, `vision`, `ocr`).
+- `kzrs detect` uses Kazeru Fast by default and prints `{"bubbles": [...], "free_text": [...]}`;
+  `--detector classic` prints the old list of boxes.
+- `kzrs models` downloads `textseg-large`, `yolo`, `ocr`, `lama` and `upscale`.
+- The agent tools `detect_bubbles`, `ocr_free_text` and `translate_page` (with `from_scratch`)
+  take an optional `detector`.
+- `kzrs export` takes `--quality` (100 is lossless), `--max-width` and `--grayscale` (`--jpeg-quality` still
+  works), `--enlarge` for the AI Upscaler (`kzrs models upscale`), and so does the agent tool
+  `export` (`quality`, `max_width`, `grayscale`, `enlarge`).
+
 ## 1.2.0 (2026-11-29)
 
 ### Kazeru

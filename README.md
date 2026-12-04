@@ -41,8 +41,9 @@ The apps are not code-signed yet, so the system asks once:
 - **macOS**: open Kazeru once, then **System Settings** → **Privacy & Security** → **Open Anyway**.
 - **Linux AppImage**: if it does not start, install `libfuse2`, or run it with `--appimage-extract-and-run`.
 
-The optional OCR and LaMa models download from inside the app the first time they are needed
-(Settings > Models).
+The optional OCR, LaMa and AI Upscaler models download from inside the app the first time they are
+needed (Settings > Models). The AI Upscaler is Real-ESRGAN realesr-animevideov3, Copyright (c) 2021
+Xintao Wang, BSD 3-Clause License.
 
 ---
 
