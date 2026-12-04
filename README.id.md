@@ -3,7 +3,7 @@
   <h1>Kazeru</h1>
 
   <p>
-    <a href="https://github.com/kouzen-neo/kzrs/releases/latest"><img src="https://img.shields.io/github/v/release/kouzen-neo/kzrs?style=for-the-badge&color=f0a43a" alt="Rilis terbaru"></a>
+    <a href="https://github.com/kouzen-neo/kazeru/releases/latest"><img src="https://img.shields.io/github/v/release/kouzen-neo/kazeru?style=for-the-badge&color=f0a43a" alt="Rilis terbaru"></a>
     <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4.svg?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-000000.svg?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">
     <img src="https://img.shields.io/badge/Linux-x86__64-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
@@ -27,7 +27,7 @@ Repositori ini berisi **rilis** dan catatan perubahan; kode sumbernya privat.
 
 ## Unduh
 
-Ambil versi terbaru di **[Releases](https://github.com/kouzen-neo/kzrs/releases/latest)**.
+Ambil versi terbaru di **[Releases](https://github.com/kouzen-neo/kazeru/releases/latest)**.
 
 | Sistem | File | Cara pasang |
 |---|---|---|
@@ -74,14 +74,17 @@ Model OCR dan LaMa (opsional) diunduh dari dalam aplikasi saat pertama kali dibu
 <p align="center"><img src="docs/assets/screenshots/progress.webp" width="900" alt="Tiap halaman menunjukkan sejauh mana prosesnya selama chapter diterjemahkan."></p>
 <p align="center"><sub>Tiap halaman menunjukkan sejauh mana prosesnya selama chapter diterjemahkan.</sub></p>
 
-<p align="center"><img src="docs/assets/screenshots/editor.webp" width="900" alt="Editor"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/editor-dark.webp"><img src="docs/assets/screenshots/editor.webp" width="900" alt="Editor"></picture></p>
 <p align="center"><sub>Editor: tiap balon adalah kotak teks yang bisa diketik ulang, diubah gayanya atau digeser.</sub></p>
 
-<p align="center"><img src="docs/assets/screenshots/projects.webp" width="900" alt="Projects"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/projects-dark.webp"><img src="docs/assets/screenshots/projects.webp" width="900" alt="Projects"></picture></p>
 <p align="center"><sub>Projects: tiap hasil terjemahan disimpan, bisa dibaca, diedit atau diekspor lagi.</sub></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/reader-dark.webp"><img src="docs/assets/screenshots/reader.webp" width="900" alt="Reader"></picture></p>
 <p align="center"><sub>Reader: mode halaman atau webtoon, bisa berdampingan dengan versi aslinya.</sub></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/glossary-dark.webp"><img src="docs/assets/screenshots/glossary.webp" width="900" alt="Glossary"></picture></p>
+<p align="center"><sub>Glossary: nama dan istilahmu, plus nama yang dipelajari Kazeru dari chapter-chapter kamu.</sub></p>
 
 ---
 
@@ -93,7 +96,7 @@ Kazeru gratis dipakai. Paket dan beli kode Pro dengan QRIS di website: [kazeru.k
 
 ## Masukan
 
-Bug dan ide: [Issues](https://github.com/kouzen-neo/kzrs/issues), atau [Discord](https://discord.gg/CdZUeMQQK).
+Bug dan ide: [Issues](https://github.com/kouzen-neo/kazeru/issues), atau [Discord](https://discord.gg/CdZUeMQQK).
 
 Perubahan tiap versi: [CHANGELOG.md](CHANGELOG.md).
 

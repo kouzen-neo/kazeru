@@ -3,7 +3,7 @@
   <h1>Kazeru</h1>
 
   <p>
-    <a href="https://github.com/kouzen-neo/kzrs/releases/latest"><img src="https://img.shields.io/github/v/release/kouzen-neo/kzrs?style=for-the-badge&color=f0a43a" alt="Latest release"></a>
+    <a href="https://github.com/kouzen-neo/kazeru/releases/latest"><img src="https://img.shields.io/github/v/release/kouzen-neo/kazeru?style=for-the-badge&color=f0a43a" alt="Latest release"></a>
     <img src="https://img.shields.io/badge/Windows-10%2F11-0078D4.svg?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-000000.svg?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">
     <img src="https://img.shields.io/badge/Linux-x86__64-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
@@ -27,7 +27,7 @@ This repository hosts the **releases** and the changelog; the source is private.
 
 ## Download
 
-Get the latest version from **[Releases](https://github.com/kouzen-neo/kzrs/releases/latest)**.
+Get the latest version from **[Releases](https://github.com/kouzen-neo/kazeru/releases/latest)**.
 
 | System | File | How to install |
 |---|---|---|
@@ -74,14 +74,17 @@ The optional OCR and LaMa models download from inside the app the first time the
 <p align="center"><img src="docs/assets/screenshots/progress.webp" width="900" alt="Each page shows how far it is while the chapter translates."></p>
 <p align="center"><sub>Each page shows how far it is while the chapter translates.</sub></p>
 
-<p align="center"><img src="docs/assets/screenshots/editor.webp" width="900" alt="Editor"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/editor-dark.webp"><img src="docs/assets/screenshots/editor.webp" width="900" alt="Editor"></picture></p>
 <p align="center"><sub>Editor: every bubble is a text box you can retype, restyle or move.</sub></p>
 
-<p align="center"><img src="docs/assets/screenshots/projects.webp" width="900" alt="Projects"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/projects-dark.webp"><img src="docs/assets/screenshots/projects.webp" width="900" alt="Projects"></picture></p>
 <p align="center"><sub>Projects: every run is kept, with its pages, to read, edit or export again.</sub></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/reader-dark.webp"><img src="docs/assets/screenshots/reader.webp" width="900" alt="Reader"></picture></p>
 <p align="center"><sub>Reader: page or webtoon mode, the original side by side if you want.</sub></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/glossary-dark.webp"><img src="docs/assets/screenshots/glossary.webp" width="900" alt="Glossary"></picture></p>
+<p align="center"><sub>Glossary: your names and terms, plus the names Kazeru learned from your chapters.</sub></p>
 
 ---
 
@@ -93,7 +96,7 @@ Kazeru is free to use. Plans and buying a Pro code with QRIS on the website: [ka
 
 ## Feedback
 
-Bugs and ideas: [Issues](https://github.com/kouzen-neo/kzrs/issues), or [Discord](https://discord.gg/W25F7Y6CsD).
+Bugs and ideas: [Issues](https://github.com/kouzen-neo/kazeru/issues), or [Discord](https://discord.gg/W25F7Y6CsD).
 
 Changes per version: [CHANGELOG.md](CHANGELOG.md).
 
