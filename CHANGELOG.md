@@ -2,6 +2,13 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.3.1 (2026-12-05)
+
+### Fixed
+- High-resolution pages need far fewer requests: large bubbles are sent as many to a request as
+  fit at full size, instead of two at a time. A 9-page chapter of 2900 px pages went from 29
+  requests to 13, which matters on free API plans with a per-minute limit.
+
 ## 1.3.0 (2026-12-04)
 
 ### Kazeru's own detector
