@@ -41,8 +41,9 @@ Aplikasinya belum ditandatangani (code signing), jadi sistem akan bertanya sekal
 - **macOS**: buka Kazeru sekali, lalu **System Settings** → **Privacy & Security** → **Open Anyway**.
 - **Linux AppImage**: kalau tidak mau jalan, pasang `libfuse2`, atau jalankan dengan `--appimage-extract-and-run`.
 
-Model OCR dan LaMa (opsional) diunduh dari dalam aplikasi saat pertama kali dibutuhkan
-(Settings > Models).
+Model OCR, LaMa, dan AI Upscaler (opsional) diunduh dari dalam aplikasi saat pertama kali dibutuhkan
+(Settings > Models). AI Upscaler memakai Real-ESRGAN realesr-animevideov3, Copyright (c) 2021
+Xintao Wang, BSD 3-Clause License.
 
 ---
 
@@ -52,13 +53,15 @@ Model OCR dan LaMa (opsional) diunduh dari dalam aplikasi saat pertama kali dibu
 - **Vision lokal**: deteksi balon, OCR, inpainting dan penataan teks berjalan di komputermu; yang
   dikirim ke penyedia terjemahan hanya potongan balon dan baris teksnya (satu gambar berisi potongan itu
   per permintaan), tidak pernah halaman utuh atau file-mu.
-- **LLM apa saja**: Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Zen, OpenCode Go, atau
-  endpoint yang kompatibel dengan OpenAI (Ollama, LM Studio, vLLM...).
+- **LLM apa saja atau tanpa API key**: Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Zen,
+  OpenCode Go, endpoint yang kompatibel dengan OpenAI (Ollama, LM Studio, vLLM...), Kazeru Local
+  offline (KazeGemPT via llama.cpp), atau terjemahan mesin tanpa key (DeepL, Google Translate,
+  Bing, Yandex).
 - **Hasil rapi**: inpainting LaMa / Telea, pemenggalan baris sesuai balon, teks Jepang vertikal,
   font komik bawaan dan preset gaya.
 - **Editor halaman**: geser, ubah ukuran dan gaya kotak, balon dialog yang digambar, tebal /
   miring / warna / font / ukuran di dalam satu baris, Translate area, kuas dengan penghapusnya
-  sendiri, restore / hapus, gambar dan layer, edit massal, undo per halaman.
+  sendiri, restore / hapus, gambar dan layer, tab Review, edit massal, undo per halaman.
 - **Pembaca dan ekspor**: mode halaman atau webtoon, membuka PDF / CBZ / ZIP / EPUB dari file
   manager, ekspor ke CBZ atau PDF.
 - **Agen AI (Pro)**: server MCP dan CLI, supaya Claude Code, OpenCode atau Codex bisa

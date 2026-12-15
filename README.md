@@ -53,13 +53,14 @@ Xintao Wang, BSD 3-Clause License.
 - **Local vision**: bubble detection, OCR, inpainting and typesetting run on your computer; the
   translation provider only gets the cut-out bubbles and text lines (one picture of them per
   request), never your whole pages or files.
-- **Any LLM**: Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Zen, OpenCode Go, or any
-  OpenAI-compatible endpoint (Ollama, LM Studio, vLLM...).
+- **Any LLM or no-key MT**: Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Zen, OpenCode Go,
+  any OpenAI-compatible endpoint (Ollama, LM Studio, vLLM...), offline Kazeru Local (KazeGemPT via
+  llama.cpp), or keyless machine translation (DeepL, Google Translate, Bing, Yandex).
 - **Clean results**: LaMa / Telea inpainting, bubble-aware line breaking, vertical Japanese,
   bundled comic fonts and style presets.
 - **Page editor**: move, resize and restyle boxes, drawn speech bubbles, bold / italic / colour /
   font / size inside a line, Translate area, brush with its own eraser, restore / erase tools,
-  pictures and layers, batch edits, undo per page.
+  pictures and layers, Review queue, batch edits, undo per page.
 - **Reader and export**: page or webtoon reading, opens PDF / CBZ / ZIP / EPUB from your file
   manager, export to CBZ or PDF.
 - **AI agents (Pro)**: an MCP server and a CLI, so Claude Code, OpenCode or Codex can

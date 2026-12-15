@@ -2,6 +2,43 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.4.0 (2026-12-15)
+
+### Interface
+- **Calmer look.** Refined dark and light palettes with clear surface steps, tabular digits in
+  Inter so numbers stay steady, Material Symbols editing icons (filled when active), a top mode
+  capsule, a floating tool rail, joined segmented controls, and a foldable bottom panel.
+- **Right-column tabs.** The editor's right column is now organized into **Edit**, **Layers**
+  (with the page navigator), and **Review**. Selecting a box on the page switches to Edit, and
+  page thumbnails show review counts.
+- **Right-click menus everywhere.** The box, page, and layer menus also open from `···` buttons,
+  and the main bar adds **Text** and **Page** menus. Whole-page actions in the inspector now
+  appear only on chapters created by hand; **About** shows clean links.
+- **Clearer text controls.** Font, size, spacing, and formatting controls are grouped once per
+  scope with named fields, and the size box accepts typed numbers cleanly.
+- **Welcome tour.** First start offers **Google Gemini** first (with a direct link to Google AI
+  Studio) and **DeepL (no key)** as the no-key option, with a fixed-height layout and an inline
+  connection test.
+
+### Translation & Detection
+- **Keyless machine translation.** **DeepL**, **Google Translate**, **Bing**, and **Yandex** are
+  separate providers without an API key; they read bubbles locally with OCR and back each other
+  up as fallbacks. OpenAI-compatible services are grouped under one picker entry.
+- **Touch-up & detection.** Touching balloons are split more cleanly while thin art specks are
+  dropped and sound effects stay separate. The **Review** tab also flags text drawn much smaller
+  than its box or the rest of the page, and refreshes automatically after background rescans.
+- **Comic fonts.** Added more OFL comic fonts with **Dekko** as the default box font and
+  **Balsamiq Sans** improved for narrow bubbles. Auto letter case keeps text as typed, missing
+  glyphs fall back cleanly, and Manga Temple was removed.
+
+### Fixed
+- **macOS:** Control-click works as right-click throughout the app.
+- **Security & reliability:** Gemini API keys are sent in headers instead of URLs and thinking
+  parts are skipped; failed OCR translation calls no longer persist as `SKIP`; multi-box erase runs
+  sequentially in one undo step; letter-case cycling and onboarding test switches no longer misfire;
+  EPUB/ZIP/PDF imports guard against multi-byte UTF-8 path panics, oversized entries, and duplicate
+  archive names.
+
 ## 1.3.1 (2026-12-05)
 
 ### Fixed
