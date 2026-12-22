@@ -58,12 +58,13 @@ Xintao Wang, BSD 3-Clause License.
   offline (KazeGemPT via llama.cpp), atau terjemahan mesin tanpa key (DeepL, Google Translate,
   Bing, Yandex).
 - **Hasil rapi**: inpainting LaMa / Telea, pemenggalan baris sesuai balon, teks Jepang vertikal,
-  font komik bawaan dan preset gaya.
-- **Editor halaman**: geser, ubah ukuran dan gaya kotak, balon dialog yang digambar, tebal /
-  miring / warna / font / ukuran di dalam satu baris, Translate area, kuas dengan penghapusnya
-  sendiri, restore / hapus, gambar dan layer, tab Review, edit massal, undo per halaman.
+  17 font komik bawaan dan preset gaya.
+- **Editor halaman**: geser, ubah ukuran dan gaya, dan ratakan kotak, 16 balon dan bentuk yang bisa
+  digambar, tebal / miring / warna / font / ukuran di dalam satu baris, Translate area, kuas dengan penghapusnya
+  sendiri, restore / hapus, gambar dan layer, antrean Review, edit massal, undo per halaman.
 - **Pembaca dan ekspor**: mode halaman atau webtoon, membuka PDF / CBZ / ZIP / EPUB dari file
-  manager, ekspor ke CBZ atau PDF.
+  manager, ekspor ke CBZ atau PDF, atau file proyek `.kz` yang menyimpan semua editan dan juga bisa
+  dibuka di [Kazeko](https://github.com/kouzen-neo/kazeko) di Android.
 - **Agen AI (Pro)**: server MCP dan CLI, supaya Claude Code, OpenCode atau Codex bisa
   memeriksa dan memperbaiki halaman untukmu.
 
@@ -71,10 +72,10 @@ Xintao Wang, BSD 3-Clause License.
 
 ## Tangkapan layar
 
-<p align="center"><img src="docs/assets/screenshots/translate.webp" width="900" alt="Translate"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/translate-dark.webp"><img src="docs/assets/screenshots/translate.webp" width="900" alt="Translate"></picture></p>
 <p align="center"><sub>Translate: masukkan halaman, pilih bahasa dan AI, lalu tekan Translate.</sub></p>
 
-<p align="center"><img src="docs/assets/screenshots/progress.webp" width="900" alt="Tiap halaman menunjukkan sejauh mana prosesnya selama chapter diterjemahkan."></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/progress-dark.webp"><img src="docs/assets/screenshots/progress.webp" width="900" alt="Tiap halaman menunjukkan sejauh mana prosesnya selama chapter diterjemahkan."></picture></p>
 <p align="center"><sub>Tiap halaman menunjukkan sejauh mana prosesnya selama chapter diterjemahkan.</sub></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/editor-dark.webp"><img src="docs/assets/screenshots/editor.webp" width="900" alt="Editor"></picture></p>
@@ -88,6 +89,8 @@ Xintao Wang, BSD 3-Clause License.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/glossary-dark.webp"><img src="docs/assets/screenshots/glossary.webp" width="900" alt="Glossary"></picture></p>
 <p align="center"><sub>Glossary: nama dan istilahmu, plus nama yang dipelajari Kazeru dari chapter-chapter kamu.</sub></p>
+
+<p align="center"><sub>Halaman komik di tangkapan layar: Blue Archive © NEXON Games &amp; Yostar, hanya untuk menunjukkan aplikasinya. Kazeru tidak berafiliasi dengan mereka.</sub></p>
 
 ---
 

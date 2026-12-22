@@ -57,12 +57,13 @@ Xintao Wang, BSD 3-Clause License.
   any OpenAI-compatible endpoint (Ollama, LM Studio, vLLM...), offline Kazeru Local (KazeGemPT via
   llama.cpp), or keyless machine translation (DeepL, Google Translate, Bing, Yandex).
 - **Clean results**: LaMa / Telea inpainting, bubble-aware line breaking, vertical Japanese,
-  bundled comic fonts and style presets.
-- **Page editor**: move, resize and restyle boxes, drawn speech bubbles, bold / italic / colour /
-  font / size inside a line, Translate area, brush with its own eraser, restore / erase tools,
+  17 bundled comic fonts and style presets.
+- **Page editor**: move, resize, restyle and line up boxes, 16 bubbles and shapes to draw, bold /
+  italic / colour / font / size inside a line, Translate area, brush with its own eraser, restore / erase tools,
   pictures and layers, Review queue, batch edits, undo per page.
 - **Reader and export**: page or webtoon reading, opens PDF / CBZ / ZIP / EPUB from your file
-  manager, export to CBZ or PDF.
+  manager, export to CBZ or PDF, or a `.kz` project file that keeps every edit and also opens in
+  [Kazeko](https://github.com/kouzen-neo/kazeko) on Android.
 - **AI agents (Pro)**: an MCP server and a CLI, so Claude Code, OpenCode or Codex can
   check and fix pages for you.
 
@@ -70,10 +71,10 @@ Xintao Wang, BSD 3-Clause License.
 
 ## Screenshots
 
-<p align="center"><img src="docs/assets/screenshots/translate.webp" width="900" alt="Translate"></p>
-<p align="center"><sub>Translate: drop pages, pick a language and an AI, press Translate.</sub></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/translate-dark.webp"><img src="docs/assets/screenshots/translate.webp" width="900" alt="Translate"></picture></p>
+<p align="center"><sub>Translate: drop pages, pick a language and a translator, press Translate.</sub></p>
 
-<p align="center"><img src="docs/assets/screenshots/progress.webp" width="900" alt="Each page shows how far it is while the chapter translates."></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/progress-dark.webp"><img src="docs/assets/screenshots/progress.webp" width="900" alt="Each page shows how far it is while the chapter translates."></picture></p>
 <p align="center"><sub>Each page shows how far it is while the chapter translates.</sub></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/editor-dark.webp"><img src="docs/assets/screenshots/editor.webp" width="900" alt="Editor"></picture></p>
@@ -87,6 +88,8 @@ Xintao Wang, BSD 3-Clause License.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/glossary-dark.webp"><img src="docs/assets/screenshots/glossary.webp" width="900" alt="Glossary"></picture></p>
 <p align="center"><sub>Glossary: your names and terms, plus the names Kazeru learned from your chapters.</sub></p>
+
+<p align="center"><sub>Comic pages in the screenshots: Blue Archive © NEXON Games &amp; Yostar, shown only to demonstrate the app. Kazeru is not affiliated with them.</sub></p>
 
 ---
 
