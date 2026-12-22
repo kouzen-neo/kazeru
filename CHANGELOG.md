@@ -2,6 +2,86 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.5.0 (2026-12-23)
+
+**Before you update:** pages that use the new bubble shapes do not open in Kazeru 1.4.0 and older.
+Update every computer you share projects with. Projects made before open as always.
+
+### New
+- **16 bubbles and shapes.** Soft, Scream, Wavy and Radio join the bubbles; Cut corners, Slanted,
+  Ribbon, Hexagon, Diamond, Heart and Star come as shapes. Lines can be solid, dashed (whispers) or
+  double. **Drag on the page** to draw one at the size you want, and change its shape any time in the
+  Edit tab or by right-click.
+- **Project files that also open on Android.** Export as .kz project saves a chapter with every box,
+  bubble and picture still editable; Kazeko, the Android app, opens and writes the same files. Files
+  made before (`.kzrs`) still open. On Windows and Linux (with `install.sh`) a double click opens them.
+- **Lettering in more languages.** Korean, Chinese, Thai, Hindi, Arabic and Russian are drawn as
+  letters, not as empty squares, with two new comic fonts: **Jua** (Korean) and **ZCOOL KuaiLe**
+  (Simplified Chinese). Arabic joins and runs from right to left, Chinese, Japanese and Thai break
+  lines by their own rules, and long words are split by the rules of their language.
+- **New Translate page.** Language, translator and output folder in one column, the pages as
+  thumbnails beside it, and a button that counts the pages and says what leaves the computer.
+- **New Settings window, with search.** Sections on the left, one clear row per setting. Press `/` to
+  find a setting by name or by a related word; Ctrl+K finds them too.
+- **Arrange boxes.** Select several boxes or pictures and the top bar lines up their edges or centers,
+  evens out the gaps, or gives them one size. **Center in bubble** puts text in the middle of its bubble.
+- **Update window.** A newer version opens a window at the start with what is new, and Get the update,
+  Later or Skip this version. It never covers a page you work on.
+
+### Editor
+- **All lettering in one place.** Font, size, style, alignment, spacing, colors and letter case are in
+  one **Typography** section under the translation. With several boxes selected, fields that differ
+  show **Mixed**, and a change touches only that field.
+- **Layers and Review.** Layers has a filter, groups and `···` menus. Review is a small button in the
+  status bar (`N issues · F8`), and minor findings are hidden by default.
+- **Clearer tool rail.** Select, then what you add to the page, then what changes it. Erase is one
+  button: choose Brush or Area above the page. The keys are the same as before.
+- **More room for the page.** The row above the page shows only while a tool has settings, and the page
+  no longer moves when it comes and goes.
+
+### Interface
+- **Soft Monochrome theme** with a neutral accent by default; **Amber** is still in Settings. Text boxes
+  keep a color each, so they are easy to tell apart.
+- **Tidier start screens, menus and shortcuts.** Translate, Editor and Reader start the same way, every
+  menu has one look, and the shortcuts are one list with a search.
+- **Clearer first start.** The welcome tour picks the theme and says exactly what is sent to the
+  translator. **Google Translate** is the choice without a key, because DeepL often turned the first
+  request down.
+- **Glossary.** Removing a term can be undone, and the list uses the whole window.
+- **Simpler Pro window**, and clearing the cache or removing a model asks for a second click.
+
+### Translation
+- **A page nobody translated is a failed page.** It is listed with the reason, and Retry takes it up
+  again. One bad page no longer ends the whole chapter.
+- **No waiting for hours.** When a service's daily quota is used up, the next translator takes over.
+- **Current models.** The defaults of Anthropic, OpenRouter, Zen and OpenCode Go had been removed by
+  those services and are replaced, also in saved settings.
+- **More services work.** Settings a model does not accept are left out, a refused answer says why, and
+  custom addresses that end in `/v1` or `/v4` work.
+- **Chapters of the same name** from different series get folders of their own.
+- **Kazeru Local.** The window does not freeze while the model loads, and the start can be cancelled.
+- **AI agents** can translate with models that read no pictures; the bubbles are read on the computer.
+
+### Fixed
+- **Cleaner erasing.** Outlined lettering goes with its outline, small specks no longer stay behind, and
+  labels beside a bubble keep their text.
+- **Your work is safe.** A crash or a full disk leaves no half page, project or setting. A page that
+  cannot be saved stays open with its changes and says why.
+- **Keys stay in the open window.** Delete, Escape or Tab in Settings no longer also act on the page
+  behind it, where Delete removed the selected box.
+- **Pages of one chapter keep their own files.** A picture or paint added to one page could replace
+  that of another, and `001.jpg` and `001.png` shared their edits.
+- **Sharper PDFs.** An A4 page is read at 1447 x 2048 instead of 893 x 1263, and long strips are no
+  longer squeezed.
+- **Books and exports.** One damaged picture is one failed page instead of a refused book, and an export
+  has every page and chapter.
+- **Editor.** A picture pasted on another page shows there, "Save page as" onto the page itself no
+  longer empties it, and zooming with the keys keeps the middle of the page in place.
+- **Reader.** Turning pages no longer waits for a slow page.
+- **Safety.** Project files from others cannot reach outside their folder, downloaded models are checked,
+  and on Linux and macOS only you can open the folder with your API keys.
+- **Linux.** `install.sh` works from a folder with spaces and on systems without a menu cache.
+
 ## 1.4.0 (2026-12-15)
 
 ### Interface
