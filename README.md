@@ -55,16 +55,18 @@ Xintao Wang, BSD 3-Clause License.
   request), never your whole pages or files.
 - **Any LLM or no-key MT**: Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Zen, OpenCode Go,
   any OpenAI-compatible endpoint (Ollama, LM Studio, vLLM...), offline Kazeru Local (KazeGemPT via
-  llama.cpp), or keyless machine translation (DeepL, Google Translate, Bing, Yandex).
+  llama.cpp), or keyless machine translation (DeepL, Google Translate, Bing, Yandex),
+  with offline English to Indonesian behind it.
 - **Clean results**: LaMa / Telea inpainting, bubble-aware line breaking, vertical Japanese,
   17 bundled comic fonts and style presets.
 - **Page editor**: move, resize, restyle and line up boxes, 16 bubbles and shapes to draw, bold /
   italic / colour / font / size inside a line, Translate area, brush with its own eraser, restore / erase tools,
   pictures and layers, Review queue, batch edits, undo per page.
+- **Backup**: settings, glossary, styles and fonts in one file, with projects and API keys if you want them.
 - **Reader and export**: page or webtoon reading, opens PDF / CBZ / ZIP / EPUB from your file
   manager, export to CBZ or PDF, or a `.kz` project file that keeps every edit and also opens in
   [Kazeko](https://github.com/kouzen-neo/kazeko) on Android.
-- **AI agents (Pro)**: an MCP server and a CLI, so Claude Code, OpenCode or Codex can
+- **AI agents (Pro)**: an MCP server and a CLI, so Claude Code, OpenCode, Codex or Antigravity can
   check and fix pages for you.
 
 ---

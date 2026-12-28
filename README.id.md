@@ -56,16 +56,17 @@ Xintao Wang, BSD 3-Clause License.
 - **LLM apa saja atau tanpa API key**: Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Zen,
   OpenCode Go, endpoint yang kompatibel dengan OpenAI (Ollama, LM Studio, vLLM...), Kazeru Local
   offline (KazeGemPT via llama.cpp), atau terjemahan mesin tanpa key (DeepL, Google Translate,
-  Bing, Yandex).
+  Bing, Yandex), dengan cadangan offline Inggris ke Indonesia di belakangnya.
 - **Hasil rapi**: inpainting LaMa / Telea, pemenggalan baris sesuai balon, teks Jepang vertikal,
   17 font komik bawaan dan preset gaya.
 - **Editor halaman**: geser, ubah ukuran dan gaya, dan ratakan kotak, 16 balon dan bentuk yang bisa
   digambar, tebal / miring / warna / font / ukuran di dalam satu baris, Translate area, kuas dengan penghapusnya
   sendiri, restore / hapus, gambar dan layer, antrean Review, edit massal, undo per halaman.
+- **Cadangan**: pengaturan, glosarium, gaya teks, dan font dalam satu file, ditambah proyek dan kunci API kalau mau.
 - **Pembaca dan ekspor**: mode halaman atau webtoon, membuka PDF / CBZ / ZIP / EPUB dari file
   manager, ekspor ke CBZ atau PDF, atau file proyek `.kz` yang menyimpan semua editan dan juga bisa
   dibuka di [Kazeko](https://github.com/kouzen-neo/kazeko) di Android.
-- **Agen AI (Pro)**: server MCP dan CLI, supaya Claude Code, OpenCode atau Codex bisa
+- **Agen AI (Pro)**: server MCP dan CLI, supaya Claude Code, OpenCode, Codex atau Antigravity bisa
   memeriksa dan memperbaiki halaman untukmu.
 
 ---

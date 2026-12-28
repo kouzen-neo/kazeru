@@ -2,6 +2,81 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.5.5 (2026-12-29)
+
+### New
+- **Offline translation** from English into Indonesian: works without internet, and steps in when Google
+  Translate, Bing, Yandex and DeepL do not answer. An optional 47 MB download in Settings > AI provider; it
+  needs Local OCR. It is simpler than an AI. Model: Opus-MT by the University of Helsinki (Apache 2.0).
+- **Backup and restore** in Settings > Storage: your settings, glossary, learned names, text styles, translation
+  memory and added fonts in one file, for a new computer or a reinstall. API keys and projects go in if you
+  choose them. Restored projects come as new ones; nothing is overwritten.
+- **Agents translate by themselves.** An AI agent connected to Kazeru reads the bubbles with its own model
+  and sets its translation in: no API key needed. It gets small pictures of the bubbles, not whole pages,
+  hears at once what does not fit, and a long chapter can be continued in a new session.
+- **Watch agents at work.** Changed boxes light up, the Pages panel marks the page being worked on and the
+  finished ones, and the badge says how far the chapter is. Notices lead to a new project, the glossary or an
+  exported file. Settings > Agents: Off, Notify or Automatic (the app goes there by itself while you are away).
+- **Antigravity** joins Claude Code, OpenCode and Codex in Settings > Agents: one click adds Kazeru to it.
+- **Setup prompt** in Settings > Agents: pick your agent, look at the prompt and copy it, and the agent adds
+  Kazeru by itself. "Other" is for agents not in the list.
+- **More agent tools:** edit many boxes at once, check a whole chapter, find and replace, the glossary, arrange
+  pages, .kz files, and undo.
+- **Agents check and repair their pages:** two balloons that ended up in one box are split, boxes are centered in
+  their balloon, and a smudged box is erased again from the original. A box that still does not fit after two tries
+  is left to you and named. They follow the genre and instructions under Settings > Prompt.
+- **LaMa when it is missed:** an agent that finds lettering on art filled the quick way asks you, then downloads the
+  model itself.
+- **Command line:** `kzrs export` writes and `kzrs new` opens .kz files, and `kzrs translate --auto-fonts` picks
+  fonts by how a line is said.
+- **Automatic fonts.** With an AI provider, each line can get a font that fits how it is said: serious,
+  shouting, sad, thoughts or horror. Off at first; turn it on in Settings > Output, where a sample page
+  shows the fonts and each one can be changed, also to a font of yours. A page uses four fonts at most.
+- **All capitals:** Settings > Output letters every translation in capitals, like most printed comics. Off at
+  first; a single box can still be changed in the editor. On the command line: `kzrs translate --caps`.
+- **Five fonts:** Caveat Brush, Creepster, Grenze Gotisch, Share Tech Mono and Sriracha.
+- **Arrange the pages of a chapter.** In the Editor's Pages panel, drag a page to another place, add
+  pictures as pages (a credits page before page 001 becomes 000), or replace a page's picture. A picture
+  dropped on the Editor can become a page too. Ctrl+Z undoes each of these.
+- **Export as ZIP,** with the same choices as CBZ.
+- **WebP pages** in CBZ and ZIP exports: a new Page format choice, made for uploading to the web.
+
+### Changed
+- **Sharing the AI provider with agents** now shares the others you set up as well, so they can take over
+  when the first one does not answer.
+- **One Export window.** CBZ, ZIP, PDF and .kz project are chosen in the window instead of four menu rows, and
+  the last choice is remembered. The Editor has an Export button at the top.
+- **Several chapters at once** can be exported as any of these, not only as CBZ (Projects, select, Export).
+- **Translating boxes again in the Editor** sends the dialogue before them along, as a chapter
+  translation does. It follows the "Keep recent dialogue as context" setting.
+- **Settings is a page now,** laid out like the other screens instead of a small window over them. Escape,
+  Ctrl+W or the gear lead back to where you were. Lists, fields and numbers look the same everywhere.
+
+### Fixed
+- **Two balloons that run into each other** get their text in the middle of each one. Before, one text could take
+  the whole balloon and the other sit against its edge, also when the detector missed a part of the balloon.
+- **Agents hear where text sits wrong** without asking for pictures: off the middle of its balloon, over another
+  text, or over the outline of its balloon. `place: auto` keeps to the box's own balloon.
+- **Text an agent sets** goes in the body of its balloon, as in a chapter translation, and erasing leaves the outline
+  of the balloon whole. Two captions as close as their lines are told apart by where their lines center.
+- **Adding Kazeru to OpenCode 1** from Settings > Agents works again; it failed on an option only OpenCode 2 has.
+- **Codex** no longer gives up on a long translation after a minute (press Remove, then Add, once).
+- **A box you are editing** is no longer replaced when an agent changes the same page: agents leave it alone, and
+  what you had not saved stays. The same goes for glossary terms an agent adds while the Glossary is open.
+- **Google Translate, DeepL and Yandex without a key** answer "too many requests" far less often: requests
+  keep a distance, a busy service is asked again after a few seconds, and Google gets a whole page in one request.
+  When a service cannot be reached, the message says that the network, a VPN or an ad blocker may block it.
+- **Google Translate without a key** works on networks where Google turned it down every time, even after days
+  without use. When a service turns the connection down, the message says so, and DeepL, which does it most, is asked last.
+- **Translating boxes in the Editor** goes on with the next provider when the chosen one does not answer, as
+  a chapter translation does, and says which one took over.
+- **The Redo button** also works after a page delete was undone; before, only Ctrl+Shift+Z did.
+- **A page picture changed in another program** is no longer drawn over without a word. With another size,
+  the Editor asks which one to use; otherwise a copy is kept in the chapter's `.kzrs/trash/replaced`.
+- **Half-downloaded JPEG pages** are reported as failed ("the picture is incomplete, download it again"),
+  instead of being translated with a gray lower half.
+- **Test connection** in Settings answers from every screen, not only when opened from Translate.
+
 ## 1.5.0 (2026-12-23)
 
 **Before you update:** pages that use the new bubble shapes do not open in Kazeru 1.4.0 and older.
