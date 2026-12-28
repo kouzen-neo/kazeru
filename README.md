@@ -58,7 +58,7 @@ Xintao Wang, BSD 3-Clause License.
   llama.cpp), or keyless machine translation (DeepL, Google Translate, Bing, Yandex),
   with offline English to Indonesian behind it.
 - **Clean results**: LaMa / Telea inpainting, bubble-aware line breaking, vertical Japanese,
-  17 bundled comic fonts and style presets.
+  22 bundled comic fonts and style presets.
 - **Page editor**: move, resize, restyle and line up boxes, 16 bubbles and shapes to draw, bold /
   italic / colour / font / size inside a line, Translate area, brush with its own eraser, restore / erase tools,
   pictures and layers, Review queue, batch edits, undo per page.

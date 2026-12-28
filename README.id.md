@@ -58,7 +58,7 @@ Xintao Wang, BSD 3-Clause License.
   offline (KazeGemPT via llama.cpp), atau terjemahan mesin tanpa key (DeepL, Google Translate,
   Bing, Yandex), dengan cadangan offline Inggris ke Indonesia di belakangnya.
 - **Hasil rapi**: inpainting LaMa / Telea, pemenggalan baris sesuai balon, teks Jepang vertikal,
-  17 font komik bawaan dan preset gaya.
+  22 font komik bawaan dan preset gaya.
 - **Editor halaman**: geser, ubah ukuran dan gaya, dan ratakan kotak, 16 balon dan bentuk yang bisa
   digambar, tebal / miring / warna / font / ukuran di dalam satu baris, Translate area, kuas dengan penghapusnya
   sendiri, restore / hapus, gambar dan layer, antrean Review, edit massal, undo per halaman.
