@@ -2,6 +2,38 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.5.6 (2026-12-30)
+
+### New
+- **Kazeru is now Kaze TL,** the same name as on Android. Only the name changed: the icon, your projects, settings,
+  Pro code and updates stay as they are, and it installs over Kazeru. On macOS the app is now "Kaze TL.app":
+  delete the old Kazeru.app after copying it.
+- **Indonesian interface.** Settings > General > Language: System, English or Indonesia. System follows the
+  computer. Common technical words stay English, and the language pages are translated into is still chosen
+  in Translate.
+- **Hayai inpainting** comes with the app and cleans lettering off art and screentones without a download. It is
+  now "Fast" in Translate and in the Editor. LaMa stays as "Accurate" for faces and dense patterns, and Auto uses
+  it when it is installed.
+- **Japanese is read much better by Local OCR,** handwriting and sound effects included, by a reader made for
+  manga. Text on the page is found by a detector trained on manga, which helps the other languages too. Local OCR
+  from before has to be updated (10 MB): the app asks when a translation needs it.
+- **Type in the box on the page.** Double-click a box in the Editor and its text can be edited right there, in its
+  font, size and color. Tab goes on to the next box; Esc or a click outside ends it. New text boxes open the same way.
+
+### Changed
+- Translating no longer asks about LaMa each time. It is asked for only when Accurate is chosen and LaMa is not
+  there.
+
+### Fixed
+- Text that disappeared: a bubble is no longer erased when the translator sends back only marks for its words; it
+  is asked again. Drawings and sound effects misread as a single letter or number stay as drawn.
+- Bubbles that Local OCR could not read get a second try, enlarged and with more contrast.
+- Tiny text: a narrow text box grows into the free space of its bubble, and words joined by marks
+  ("Setan...bunuh!", "Benar-benar") can go on the next line. Text never gets too small to read; what does not fit
+  is in the Review list.
+- Chinese lines are joined without a space, so sentences reach the translator whole.
+- The Review list no longer says "Text does not fit" about some texts that do.
+
 ## 1.5.5 (2026-12-29)
 
 ### New
