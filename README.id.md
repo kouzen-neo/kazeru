@@ -98,7 +98,7 @@ Xintao Wang, BSD 3-Clause License.
 
 ## Gratis dan Pro
 
-Kazeru gratis dipakai. Paket dan beli kode Pro dengan QRIS di website: [kazeru.kouzen.my.id/id/supporter](https://kazeru.kouzen.my.id/id/supporter/).
+Kazeru gratis dipakai. Paket dan beli kode Pro dengan QRIS atau PayPal di website: [kazeru.kouzen.my.id/id/supporter](https://kazeru.kouzen.my.id/id/supporter/).
 
 ---
 
@@ -112,7 +112,9 @@ Perubahan tiap versi: [CHANGELOG.md](CHANGELOG.md).
 
 ## Dukungan
 
-Kalau suka Kazeru, kamu bisa mendukungnya di [Ko-fi](https://ko-fi.com/kouzenakashi). Donasi tidak termasuk kode Pro; Pro dijual di [website](https://kazeru.kouzen.my.id/id/supporter/).
+<a href="https://ko-fi.com/kouzenakashi"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="36" alt="Dukung di Ko-fi"></a>
+
+Donasi tidak termasuk kode Pro; Pro dijual di [website](https://kazeru.kouzen.my.id/id/supporter/).
 
 ---
 
