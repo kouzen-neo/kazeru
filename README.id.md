@@ -110,6 +110,12 @@ Perubahan tiap versi: [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
+## Dukungan
+
+Kalau suka Kazeru, kamu bisa mendukungnya di [Ko-fi](https://ko-fi.com/kouzenakashi). Donasi tidak termasuk kode Pro; Pro dijual di [website](https://kazeru.kouzen.my.id/id/supporter/).
+
+---
+
 ## Lisensi
 
 Freeware proprietary. Hak cipta dilindungi.

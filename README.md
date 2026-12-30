@@ -110,6 +110,12 @@ Changes per version: [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
+## Support
+
+If you like Kazeru, you can support it on [Ko-fi](https://ko-fi.com/kouzenakashi). Donations do not include a Pro code; Pro is sold on the [website](https://kazeru.kouzen.my.id/supporter/).
+
+---
+
 ## License
 
 Proprietary freeware. All rights reserved.
