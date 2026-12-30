@@ -2,6 +2,31 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.5.7 (2026-12-31)
+
+### Fixed
+- **Hearts and other symbols** such as ♡ ♥ ♪ ★ were drawn as an empty box in fonts that lack them. They now come
+  from a font that has them. The page check also names symbols no font can draw.
+- **Agents (MCP): no more text on white boxes first.** With LaMa installed, a page showed the translation on plain
+  patches and was cleaned afterwards. It now appears once, already cleaned.
+- **White remains around erased narration.** Lettering with a white outline over a wall or another light background
+  left the shape of its lines behind. The outline is now found there too, and the lines are erased as one area.
+  Erasing boxes in the Editor now finds the lettering the same way as Translate, so it gives the same result.
+- **Large captions were skipped** as if they were sound effects. Lines of large words are now read and translated;
+  logos and sound effects still stay as drawn.
+- **Tiny text in a roomy balloon** that runs into another one: the text now gets the whole balloon.
+
+### New
+- **Agents (MCP) need fewer steps for a chapter.** Handing in a translation also brings the next pages, corrections
+  of several pages go in one call, and Kazeru itself mends text that is too large or sits wrong in its balloon.
+- **Agents stop when the translation is done** and ask whether you want a check or an export, instead of checking
+  by themselves.
+
+### Changed
+- **Agents (MCP)** follow the inpainting chosen in Translate: with Hayai they clean pages with Hayai, also when LaMa
+  is installed. The original lettering is erased while the agent still translates, so its pages are ready
+  sooner. Pages it already looked at are not searched for text again.
+
 ## 1.5.6 (2026-12-30)
 
 ### New
