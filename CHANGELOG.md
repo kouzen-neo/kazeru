@@ -5,9 +5,6 @@ All notable changes to KZRS, newest first.
 ## 1.5.6 (2026-12-30)
 
 ### New
-- **Kazeru is now Kaze TL,** the same name as on Android. Only the name changed: the icon, your projects, settings,
-  Pro code and updates stay as they are, and it installs over Kazeru. On macOS the app is now "Kaze TL.app":
-  delete the old Kazeru.app after copying it.
 - **Indonesian interface.** Settings > General > Language: System, English or Indonesia. System follows the
   computer. Common technical words stay English, and the language pages are translated into is still chosen
   in Translate.

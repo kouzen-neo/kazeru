@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="docs/assets/app_icon.png" width="100" alt="Logo Kaze TL" />
-  <h1>Kaze TL</h1>
+  <img src="docs/assets/app_icon.png" width="100" alt="Logo Kazeru" />
+  <h1>Kazeru</h1>
 
   <p>
     <a href="https://github.com/kouzen-neo/kazeru/releases/latest"><img src="https://img.shields.io/github/v/release/kouzen-neo/kazeru?style=for-the-badge&color=f0a43a" alt="Rilis terbaru"></a>
@@ -16,7 +16,7 @@
   </p>
 </div>
 
-Kaze TL (dulu Kazeru) adalah penerjemah manga dan komik untuk desktop, dibuat dengan Rust. Kaze TL menemukan balon
+Kazeru adalah penerjemah manga dan komik untuk desktop, dibuat dengan Rust. Kazeru menemukan balon
 dialog dan teks bebas di halaman dengan AI di perangkat, menerjemahkannya dengan penyedia LLM
 pilihanmu (atau yang lokal seperti Ollama atau LM Studio), menghapus tulisan aslinya, lalu
 menata terjemahannya kembali di halaman. Ada editor halaman, pembaca, dan ekspor CBZ/PDF.
@@ -33,12 +33,12 @@ Ambil versi terbaru di **[Releases](https://github.com/kouzen-neo/kazeru/release
 |---|---|---|
 | Windows 10/11 (64-bit) | `KZRS-Setup-<versi>-x64.exe` | Jalankan dan ikuti langkahnya (tidak perlu admin). `KZRS-<versi>-x64.msi` adalah aplikasi yang sama untuk IT / PC kantor. |
 | Linux x86_64 (Ubuntu 24.04, Debian 13, Fedora 39, Mint 22 atau lebih baru) | `KZRS-<versi>-x86_64.AppImage` | Jadikan executable (`chmod +x`, atau Properties → Allow executing) lalu buka. Ada juga `.tar.gz` dengan `install.sh` untuk menu aplikasi. |
-| macOS 13.4 atau lebih baru (Apple Silicon: M1 sampai M5) | `KZRS-<versi>-macos-arm64.dmg` | Buka `.dmg` lalu seret **Kaze TL** ke **Applications**. Mac Intel belum didukung. |
+| macOS 13.4 atau lebih baru (Apple Silicon: M1 sampai M5) | `KZRS-<versi>-macos-arm64.dmg` | Buka `.dmg` lalu seret **Kazeru** ke **Applications**. Mac Intel belum didukung. |
 
 Aplikasinya belum ditandatangani (code signing), jadi sistem akan bertanya sekali:
 
 - **Windows**: "Windows protected your PC" → **More info** → **Run anyway**.
-- **macOS**: buka Kaze TL sekali, lalu **System Settings** → **Privacy & Security** → **Open Anyway**.
+- **macOS**: buka Kazeru sekali, lalu **System Settings** → **Privacy & Security** → **Open Anyway**.
 - **Linux AppImage**: kalau tidak mau jalan, pasang `libfuse2`, atau jalankan dengan `--appimage-extract-and-run`.
 
 Inpainting Hayai sudah ada di aplikasi. Model OCR, LaMa, dan AI Upscaler (opsional) diunduh dari dalam aplikasi saat pertama kali dibutuhkan
@@ -66,7 +66,7 @@ Xintao Wang, BSD 3-Clause License.
 - **Cadangan**: pengaturan, glosarium, gaya teks, dan font dalam satu file, ditambah proyek dan kunci API kalau mau.
 - **Pembaca dan ekspor**: mode halaman atau webtoon, membuka PDF / CBZ / ZIP / EPUB dari file
   manager, ekspor ke CBZ atau PDF, atau file proyek `.kz` yang menyimpan semua editan dan juga bisa
-  dibuka di [Kaze TL untuk Android](https://github.com/kouzen-neo/kazeko).
+  dibuka di [Kazeko](https://github.com/kouzen-neo/kazeko) di Android.
 - **Agen AI (Pro)**: server MCP dan CLI, supaya Claude Code, OpenCode, Codex atau Antigravity bisa
   memeriksa dan memperbaiki halaman untukmu.
 
@@ -90,15 +90,15 @@ Xintao Wang, BSD 3-Clause License.
 <p align="center"><sub>Reader: mode halaman atau webtoon, bisa berdampingan dengan versi aslinya.</sub></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/glossary-dark.webp"><img src="docs/assets/screenshots/glossary.webp" width="900" alt="Glossary"></picture></p>
-<p align="center"><sub>Glossary: nama dan istilahmu, plus nama yang dipelajari Kaze TL dari chapter-chapter kamu.</sub></p>
+<p align="center"><sub>Glossary: nama dan istilahmu, plus nama yang dipelajari Kazeru dari chapter-chapter kamu.</sub></p>
 
-<p align="center"><sub>Halaman komik di tangkapan layar: Blue Archive © NEXON Games &amp; Yostar, hanya untuk menunjukkan aplikasinya. Kaze TL tidak berafiliasi dengan mereka.</sub></p>
+<p align="center"><sub>Halaman komik di tangkapan layar: Blue Archive © NEXON Games &amp; Yostar, hanya untuk menunjukkan aplikasinya. Kazeru tidak berafiliasi dengan mereka.</sub></p>
 
 ---
 
 ## Gratis dan Pro
 
-Kaze TL gratis dipakai. Paket dan beli kode Pro dengan QRIS di website: [kazeru.kouzen.my.id/id/supporter](https://kazeru.kouzen.my.id/id/supporter/).
+Kazeru gratis dipakai. Paket dan beli kode Pro dengan QRIS di website: [kazeru.kouzen.my.id/id/supporter](https://kazeru.kouzen.my.id/id/supporter/).
 
 ---
 
