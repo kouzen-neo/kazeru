@@ -2,6 +2,48 @@
 
 All notable changes to KZRS, newest first.
 
+## 1.5.8 (2027-01-01)
+
+### New
+- **PSD export (Pro)**: File > Export > PSD writes a ZIP with one PSD for each page, to finish it in Photoshop. Text
+  stays text that can be edited, with outline, shadow and glow as layer styles; bubbles, pictures, paint, the
+  cleaned page and the original are on layers of their own. Also `kzrs export --psd`, and for agents.
+- **PSD export: what it holds.** The original text of each box comes along as hidden text layers, to compare it with the
+  translation (read with Local OCR), and the ZIP has a folder with the fonts of the text to install. The export
+  window can leave these and the original page out, or put bubbles and pictures into the cleaned page
+  (`--leave-out` on the command line).
+- **PSD files are safer to paint on.** The cleaned page and the original are locked, with an empty "Retouch" layer over
+  them. The files say that their colours are sRGB. An agent no longer writes over a `.psd` that is already there.
+- **Local OCR reads Russian, Ukrainian and Thai** with two extra models (8 MB each, Settings > Models). They are
+  optional and no part of the Local OCR download. Once there, Kazeru notices the language by itself. Without the
+  one for Russian and Ukrainian, the log of a translation points it out when a chapter looks like one of them.
+- **Clone stamp** in the Editor (S): click what to copy, then paint it over another place, for example to mend
+  screentone. The copy lies on the paint layer, so it can be undone or erased and the page under it stays as it was.
+- **All AI providers in the Translate menu.** The menu on the AI card lists every provider that Settings has, also
+  Kazeru Local and Offline translation. One that is not set up says what it needs: choosing it opens Settings for
+  the key, or the download is offered when you translate.
+
+### Changed
+- **The bar over the page is gone while you select** (Center in bubble and lining boxes up). Both are in the
+  right-click menu, and the page keeps the room. The bar of the other tools has no line under it anymore.
+- **Kazeru no longer asks you to download LaMa** before a translation, in the Editor or through agents. Hayai, which
+  comes with Kazeru, cleans the art. LaMa is still there for who wants it: download it under Settings > Models, or
+  pick it under Inpainting. If you already have it, nothing changes.
+- **Hayai loads when Kazeru opens**, in the background, and translating, the Editor and agents share it. The first
+  page no longer waits for it.
+- **Local OCR reads Korean better**, and Spanish, French, German and Portuguese too, with a new model of the same size.
+  If you already have Local OCR, Kazeru offers the new model (14 MB) and reads with the old one until then.
+
+### Fixed
+- **Text stays in place while you type on the page.** It moved up a little, could break its lines elsewhere, and a
+  white box behind it covered the line of the balloon. Now it has the lines, the height and the outline it is drawn with.
+- **A bubble added to a box on a balloon has the size of that balloon**, not 18% more. Switching the text between box
+  and oval keeps the size of the bubble; the text box changes instead.
+- **The header of the Pages panel** fits the narrow panel: the number of pages is next to the title, the name of the
+  chapter takes one line.
+- **Typing on the page:** the Translation field on the right showed the selection without the first letter of a
+  wrapped line. It was selected all along; now it shows.
+
 ## 1.5.7 (2026-12-31)
 
 ### Fixed

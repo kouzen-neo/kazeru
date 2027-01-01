@@ -65,7 +65,7 @@ Xintao Wang, BSD 3-Clause License.
   sendiri, restore / hapus, gambar dan layer, antrean Review, edit massal, undo per halaman.
 - **Cadangan**: pengaturan, glosarium, gaya teks, dan font dalam satu file, ditambah proyek dan kunci API kalau mau.
 - **Pembaca dan ekspor**: mode halaman atau webtoon, membuka PDF / CBZ / ZIP / EPUB dari file
-  manager, ekspor ke CBZ atau PDF, atau file proyek `.kz` yang menyimpan semua editan dan juga bisa
+  manager, ekspor ke CBZ, PDF, atau PSD berlayer (Pro), atau file proyek `.kz` yang menyimpan semua editan dan juga bisa
   dibuka di [Kazeko](https://github.com/kouzen-neo/kazeko) di Android.
 - **Agen AI (Pro)**: server MCP dan CLI, supaya Claude Code, OpenCode, Codex atau Antigravity bisa
   memeriksa dan memperbaiki halaman untukmu.

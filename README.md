@@ -65,7 +65,7 @@ Xintao Wang, BSD 3-Clause License.
   pictures and layers, Review queue, batch edits, undo per page.
 - **Backup**: settings, glossary, styles and fonts in one file, with projects and API keys if you want them.
 - **Reader and export**: page or webtoon reading, opens PDF / CBZ / ZIP / EPUB from your file
-  manager, export to CBZ or PDF, or a `.kz` project file that keeps every edit and also opens in
+  manager, export to CBZ, PDF or layered PSD (Pro), or a `.kz` project file that keeps every edit and also opens in
   [Kazeko](https://github.com/kouzen-neo/kazeko) on Android.
 - **AI agents (Pro)**: an MCP server and a CLI, so Claude Code, OpenCode, Codex or Antigravity can
   check and fix pages for you.
